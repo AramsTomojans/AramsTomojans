@@ -1,6 +1,6 @@
 ### Hi, I'm Arams 👋
 
-I'm a full-stack developer in Thessaloniki, Greece. I started in 2017 with websites, then moved to the MEAN stack. Since 2022 I have run **Atom Software Group**, where I build our products myself, from the database schema to the app in the store.
+I'm a full-stack developer in Thessaloniki, Greece. I started in 2017 with websites, then moved to the MEAN stack. Since then I have built SaaS products, Angular web applications and iOS/Android apps. In 2022 I founded **Atom Software Group**, where I design and build our products and client projects end to end.
 
 **Stack:** Angular · TypeScript · Node.js · Express · MongoDB · Capacitor (iOS/Android) · Socket.IO · Stripe · Docker · nginx · LLM integrations & MCP
 
@@ -10,7 +10,7 @@ I'm a full-stack developer in Thessaloniki, Greece. I started in 2017 with websi
 |---|---|
 | [**Atom Retail**](https://atom-retail.gr) | A system for shops with Greek e-invoicing (AADE myDATA) |
 | [**Myathlisi**](https://myathlisi.gr) | Platform for sports clubs, parents and athletes: online payments with Stripe, iOS and Android apps. 3,200 clubs and 8,000+ users. |
-| [**Slevori B2B**](https://b2b.slevori.com) | Client project. I built the admin panel (production, warehouse, orders), iOS and Android apps for B2B customers, an Android app for sales reps and the SoftOne ERP integration. 6,000+ B2B customers use it. |
+| [**Slevori B2B**](https://b2b.slevori.com) | Client project. A B2B ordering platform used by 6,000+ business customers, on the web and as iOS/Android apps. It also has a mobile app for sales reps and an admin panel for production, warehouse and orders, all integrated with the SoftOne ERP. |
 | **AtomERP** | Our own ERP for finance, projects and a client portal, with an iOS app that updates over the air |
 
 These are closed source. What I can share is open source:
