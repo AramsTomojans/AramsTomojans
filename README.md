@@ -20,7 +20,7 @@ These are closed source. What I can share is open source:
 
 ### How I work
 
-I like to own a feature from start to end: talk to the user, design the data, write the code, deploy it and fix it when it breaks.
+I like to own a feature from start to end: design the data, write the code, deploy it and fix it when it breaks.
 
 ### Open to work
 
