@@ -19,6 +19,10 @@ These are closed source. What I can share is open source:
 - [**acs-courier**](https://github.com/AramsTomojans/acs-courier) ([npm](https://www.npmjs.com/package/acs-courier)): a Node.js client for the ACS Courier API (Greece, Cyprus): vouchers, PDF labels, pickup lists, tracking, prices and address lookup. It comes from the shipping module of Slevori B2B, where it runs every day.
 - [**viva-wallet**](https://github.com/AramsTomojans/viva-wallet) ([npm](https://www.npmjs.com/package/viva-wallet)): a Node.js client for Viva Wallet online payments: Smart Checkout orders, payment verification, webhooks, refunds, pre-auth capture and recurring charges. It checks every payment with Viva itself, not only the webhook.
 
+I also contribute to other open source projects:
+
+- [**Elastic Kibana**](https://github.com/elastic/kibana/pull/312228) (pull request, under review): search API keys by creation date in the API keys management page, for the Platform Security team ([issue #181164](https://github.com/elastic/kibana/issues/181164)).
+
 ### How I work
 
 I like to own a feature from start to end: design the data, write the code, deploy it and fix it when it breaks.
