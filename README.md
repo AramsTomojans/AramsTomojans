@@ -18,6 +18,7 @@ These are closed source. What I can share is open source:
 - [**aade-mydata**](https://github.com/AramsTomojans/aade-mydata) ([npm](https://www.npmjs.com/package/aade-mydata)): a Node.js client for the Greek myDATA e-invoicing API, with company lookup by Greek VAT number (ΑΦΜ) and EU VIES checks. It comes from the invoicing code of the products above and is tested against AADE's official schema.
 - [**acs-courier**](https://github.com/AramsTomojans/acs-courier) ([npm](https://www.npmjs.com/package/acs-courier)): a Node.js client for the ACS Courier API (Greece, Cyprus): vouchers, PDF labels, pickup lists, tracking, prices and address lookup. It comes from the shipping module of Slevori B2B, where it runs every day.
 - [**viva-wallet**](https://github.com/AramsTomojans/viva-wallet) ([npm](https://www.npmjs.com/package/viva-wallet)): a Node.js client for Viva Wallet online payments: Smart Checkout orders, payment verification, webhooks, refunds, pre-auth capture and recurring charges. It checks every payment with Viva itself, not only the webhook.
+- [**capacitor-selfhost-updater**](https://github.com/AramsTomojans/capacitor-selfhost-updater) ([npm](https://www.npmjs.com/package/capacitor-selfhost-updater)): signed over-the-air updates for Capacitor apps from your own server, with releases to a single phone, revoke and rollback. Tested on a real iPhone and an Android emulator.
 
 ### How I work
 
